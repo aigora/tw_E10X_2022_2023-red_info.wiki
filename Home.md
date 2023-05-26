@@ -1,0 +1,24 @@
+# ¡¡BIENVENIDO A RED INFO!!
+
+![logo](https://github.com/aigora/tw_E10X_2022_2023-red_info/blob/master/logo.png)
+
+## **Descripción de la aplicación.**
+Realización de un programa que permita obtener cálculos estadísticos a partir de datos recogidos permitiendo al usuario interactuar mediante un menú de opciones que permite hacer los cálculos necesarios.
+
+## **Objetivo.**
+El objetivo del trabajo consiste en analizar los datos de generación de energía eléctrica en España proporcionados por Red Eléctrica Española y visualizar los datos de generación de energía eléctrica de España en una gráfica de barras mensual mediante la aplicación de funciones que puedan hacer cálculos de los datos estadísticos, utilización de ficheros para su lectura y para guardar nuevos datos.
+
+## **Funcionamiento.**
+**1. Diagrama de flujo**
+
+Aquí se muestra el diagrama de flujo que representa el funcionamiento del programa realizado.
+
+**2. Introducción**
+
+Al abrir el programa aparece un mensaje de bienvenida.
+
+
+
+
+
+
