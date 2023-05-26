@@ -15,7 +15,9 @@ Aquí se muestra el diagrama de flujo que representa el funcionamiento del progr
 
 **2. Introducción**
 
-Al abrir el programa aparece un mensaje de bienvenida.
+Al abrir el programa aparece el menú con un mensaje de bienvenida.
+![Bienvenida](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/03cb4e26-da78-4237-861d-7eb91e88c488)
+
 
 
 
