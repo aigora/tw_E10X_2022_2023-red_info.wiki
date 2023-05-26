@@ -27,15 +27,15 @@ A continuación aparece el menú principal donde disponemos de cuatro opciones a
 
 Para esto se ha utilizado la función `void Menu_Inicial ()` que hace que se impriman todas esas opciones, además de utilizar la función `void Hora()` para que en cada parte del código te aparezca la fecha y hora del día que estas jugando.
 
-En el caso de escoger la opción 1 aparece el menú de Energías Renovables, para ello se utiliza la función :`void EnergiasRenovables();`.
+En el caso de escoger la opción 1 aparece el menú de Energías Renovables, para ello se utiliza la función :`void EnergiasRenovables()`.
 
 ![EnergíaRenovable](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/5e8788a2-e88d-450a-bc17-46279b391564)
 
-En el caso de escoger la opción 2 aparece el menú de Energías No Renovables, para ello se utiliza la función :`void EnergiasNoRenovables();`.
+En el caso de escoger la opción 2 aparece el menú de Energías No Renovables, para ello se utiliza la función :`void EnergiasNoRenovables()`.
 
 ![EnergíaNORenovable](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/5257066b-e855-497c-b2cf-a650b59cbf6b)
 
-En el caso de escoger la opción 3 aparece el menú de Energía Total, para ello se utiliza la función :`void EnergiasTotal();`.
+En el caso de escoger la opción 3 aparece el menú de Energía Total, para ello se utiliza la función :`void EnergiasTotal()`.
 
 ![EnergíaTotal](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/d8d33c1b-ef4e-4e49-bea9-0e74dd3acc85)
 
@@ -43,6 +43,6 @@ En el caso de escoger la opción 4 aparece el menú de la información acerca de
 
 ![Información](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/5d1a7127-4ac9-4a82-bae3-68d0c7530fb3)
 
-Con todos los menús teniendo la opción de volver al menú principal utilizando la función `void VolverAlMenu();`.
+Con todos los menús teniendo la opción de volver al menú principal utilizando la función `void VolverAlMenu()`.
 
 
