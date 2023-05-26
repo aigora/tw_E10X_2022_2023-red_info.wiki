@@ -39,7 +39,7 @@ En el caso de escoger la opción 3 aparece el menú de Energía Total, para ello
 
 ![EnergíaTotal](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/d8d33c1b-ef4e-4e49-bea9-0e74dd3acc85)
 
-En el caso de escoger la opción 4 aparece el menú de la información acerca de las energías, para ello se utiliza la función :`void informacion();`.
+En el caso de escoger la opción 4 aparece el menú de la información acerca de las energías, para ello se utiliza la función :`void informacion()`.
 
 ![Información](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/5d1a7127-4ac9-4a82-bae3-68d0c7530fb3)
 
