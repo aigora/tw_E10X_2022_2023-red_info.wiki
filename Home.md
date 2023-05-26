@@ -15,7 +15,7 @@ Aquí se muestra el diagrama de flujo que representa el funcionamiento del progr
 
 **2. Introducción**
 
-Al abrir el programa aparece el menú con un mensaje de bienvenida, que aparece en la función `void Red_Info()`
+Al abrir el programa aparece el menú con un mensaje de bienvenida, que aparece en la función `void Red_Info()`.
 
 ![Bienvenida](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/03cb4e26-da78-4237-861d-7eb91e88c488)
 
@@ -25,7 +25,7 @@ A continuación aparece el menú principal donde disponemos de cuatro opciones a
 
 ![menú principal](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/226d24e3-f12b-44e2-bdde-c59ecd7e149f)
 
-Para esto se ha utilizado la función `void Menu_Inicial ()` que hace que se impriman todas esas opciones, además de utilizar la función `void Hora()` para que en cada parte del código te aparezca la fecha y hora del día que estas jugando.
+Para esto se ha utilizado la función `void Menu_Inicial ()` que hace que se impriman todas esas opciones, además de utilizar la función `void Hora()` para que en cada parte del código te aparezca la fecha y hora del día.
 
 En el caso de escoger la opción 1 aparece el menú de Energías Renovables, para ello se utiliza la función :`void EnergiasRenovables()`.
 
