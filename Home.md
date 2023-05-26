@@ -15,7 +15,7 @@ Aquí se muestra el diagrama de flujo que representa el funcionamiento del progr
 
 **2. Introducción**
 
-Al abrir el programa aparece el menú con un mensaje de bienvenida, que aparece en la función `void Red_Info()`.
+Al abrir el programa aparece el menú con un mensaje de bienvenida, que aparece en la función: `void Red_Info()`.
 
 ![Bienvenida](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/03cb4e26-da78-4237-861d-7eb91e88c488)
 
@@ -43,6 +43,6 @@ En el caso de escoger la opción 4 aparece el menú de la información acerca de
 
 ![Información](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/5d1a7127-4ac9-4a82-bae3-68d0c7530fb3)
 
-Con todos los menús teniendo la opción de volver al menú principal utilizando la función `void VolverAlMenu()`.
+Con todos los menús teniendo la opción de volver al menú principal utilizando la función:`void VolverAlMenu()`.
 
 
