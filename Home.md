@@ -59,3 +59,13 @@ En el caso de escoger toda la información acerca de una energía únicamente te
 
 Dentro de lo que hemos llamado cálculo, que se recoge en la función `void calculos()`, de las que hemos creado 3 diferentes para cada menú de energía; renovable, no renovable y total. Dentro aparece un nuevo menú de las nuevas opciones que podemos escoger como las diferentes operaciones que podemos escoger o que salga el fichero con todas las energías.
 
+![Calculos](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/4e28cab1-542b-47b5-8ee5-6c34047f89c7)
+
+Para la opción de máximo nos pide la energía de la cual queramos calcular el valor máximo, el funcionamiento esta en la función: `float calcularMaximo(ENERGIA dato[])`.
+
+![Captura de pantalla 2023-05-27 101220](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/1f651c77-3331-43b7-8090-c8d343eba6d3)
+
+Para el caso del mínimo es prácticamente idéntico, nos pide la energía de la cual queramos calcular el valor mínimo, el funcionamiento esta en la función: `float calcularMinimo(ENERGIA dato[])`.
+
+
+
