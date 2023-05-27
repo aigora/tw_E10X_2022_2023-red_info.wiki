@@ -45,7 +45,7 @@ En el caso de escoger la opción 4 aparece el menú de la información acerca de
 
 Con todos los menús teniendo la opción de volver al menú principal utilizando la función:`void VolverAlMenu()`.
 
-## **Funciones.**
+## **Buscar información.**
 
 En el caso de escoger información de una fecha, el funcionamiento es el siguiente: Primero nos piden que escribamos el año en el que queramos buscar la información, luego el mes y por último la energía que queramos. El código de esta recogido en la función: `float Buscar_por_fecha(ENERGIA dato[], FECHAS fechas[], char Fecha_elegida[])`.
 
@@ -55,4 +55,7 @@ En el caso de escoger toda la información acerca de una energía únicamente te
 
 ![Todas energías](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/bfece279-2add-4e4d-834f-4f1274bd4843)
 
+## **Cálculos.**
+
+Dentro de lo que hemos llamado cálculo, que se recoge en la función `void calculos()`, de las que hemos creado 3 diferentes para cada menú de energía; renovable, no renovable y total. Dentro aparece un nuevo menú de las nuevas opciones que podemos escoger como las diferentes operaciones que podemos escoger o que salga el fichero con todas las energías.
 
