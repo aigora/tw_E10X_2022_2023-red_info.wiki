@@ -67,5 +67,6 @@ Para la opción de máximo nos pide la energía de la cual queramos calcular el 
 
 Para el caso del mínimo es prácticamente idéntico, nos pide la energía de la cual queramos calcular el valor mínimo, el funcionamiento esta en la función: `float calcularMinimo(ENERGIA dato[])`.
 
+![Minimo](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/d2b9e017-22f6-44c8-a83b-eef296c4fd26)
 
 
