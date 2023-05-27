@@ -47,4 +47,12 @@ Con todos los menús teniendo la opción de volver al menú principal utilizando
 
 ## **Funciones.**
 
+En el caso de escoger información de una fecha, el funcionamiento es el siguiente: Primero nos piden que escribamos el año en el que queramos buscar la información, luego el mes y por último la energía que queramos.
+
+![Funcionamiento](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/0909cd14-116e-4075-a665-1b05236ad4ca)
+
+En el caso de escoger toda la información acerca de una energía únicamente tenemos que teclear el nombre de la energía que queramos y ya aparecen en pantalla todos los datos.
+
+![Todas energías](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/bfece279-2add-4e4d-834f-4f1274bd4843)
+
 
