@@ -45,7 +45,9 @@ En el caso de escoger la opción 4 aparece el menú de la información acerca de
 
 Con todos los menús teniendo la opción de volver al menú principal utilizando la función:`void VolverAlMenu()`.
 
-## **Buscar información.**
+## **Análisis.**
+
+Este menú que esta recogido en la función: `analisis1()`, de las que hemos creado 3 diferentes para cada menú de energía; renovable, no renovable y total.
 
 En el caso de escoger información de una fecha, el funcionamiento es el siguiente: Primero nos piden que escribamos el año en el que queramos buscar la información, luego el mes y por último la energía que queramos. El código de esta recogido en la función: `float Buscar_por_fecha(ENERGIA dato[], FECHAS fechas[], char Fecha_elegida[])`.
 
@@ -69,4 +71,5 @@ Para el caso del mínimo es prácticamente idéntico, nos pide la energía de la
 
 ![Minimo](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/d2b9e017-22f6-44c8-a83b-eef296c4fd26)
 
+Para la opción quinta, donde se imprime toda la información de todas las energías y todos los años, el funcionamiento es teclear 5 y directamente aparece toda la información, no hay que hacer nada adicional. Esto se ha podido hacer debido a dos funciones, la primera que almacena el fichero: `void Lee_Fichero(ENERGIA dato[], CADENAS cadenas[], FECHAS fechas[])` y la segunda que lo escribe: `Escribe_Fichero(dato,cadenas,fechas)`.
 
