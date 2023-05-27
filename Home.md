@@ -73,3 +73,5 @@ Para el caso del mínimo es prácticamente idéntico, nos pide la energía de la
 
 Para la opción quinta, donde se imprime toda la información de todas las energías y todos los años, el funcionamiento es teclear 5 y directamente aparece toda la información, no hay que hacer nada adicional. Esto se ha podido hacer debido a dos funciones, la primera que almacena el fichero: `void Lee_Fichero(ENERGIA dato[], CADENAS cadenas[], FECHAS fechas[])` y la segunda que lo escribe: `Escribe_Fichero(dato,cadenas,fechas)`.
 
+![Fichero](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/cbfed6a6-8d5f-4037-95cd-522a5d9b8ea0)
+
