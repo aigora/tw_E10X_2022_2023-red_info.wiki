@@ -45,4 +45,6 @@ En el caso de escoger la opción 4 aparece el menú de la información acerca de
 
 Con todos los menús teniendo la opción de volver al menú principal utilizando la función:`void VolverAlMenu()`.
 
+## **Funciones.**
+
 
