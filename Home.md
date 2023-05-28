@@ -13,6 +13,8 @@ El objetivo del trabajo consiste en analizar los datos de generación de energí
 
 Aquí se muestra el diagrama de flujo que representa el funcionamiento del programa realizado.
 
+![Diagrama flujo drawio](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/55bc1004-8335-4f22-854e-547bbd202b64)
+
 **2. Introducción**
 
 Al abrir el programa aparece el menú con un mensaje de bienvenida, que aparece en la función: `void Red_Info()`.
