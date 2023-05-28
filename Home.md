@@ -55,7 +55,7 @@ En el caso de escoger información de una fecha, el funcionamiento es el siguien
 
 O directamente seleccionar la energía que queramos y poniendo la fecha ya sale la información.
 
-![Captura de pantalla 2023-05-28 100200](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/3097be27-0a41-4bab-8861-9a5f08de7dec)
+![Nuclear directamente](https://github.com/aigora/tw_E10X_2022_2023-red_info/assets/80200748/d78fda32-0e19-4db6-8a11-eae4c6fa10a2)
 
 En el caso de escoger toda la información acerca de una energía únicamente tenemos que teclear el nombre de la energía que queramos y ya aparecen en pantalla todos los datos. El código aparece en la función: `void Imprime_Magnitudes_Energia(ENERGIA dato[], FECHAS fechas[])`.
 
